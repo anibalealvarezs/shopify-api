@@ -30,12 +30,6 @@
     "psr/log": "^1.0 || ^2.0 || ^3.0",
     "php": ">=8.3"
   },
-  "repositories": [
-    {
-      "type": "composer",
-      "url": "https://satis.anibalalvarez.com/"
-    }
-  ],
   "autoload": {
     "psr-4": {
       "Anibalealvarezs\\ShopifyApi\\": "src"
